@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-01
+
 ### Changed
 - `--help` now explains that a file attached with `--attachment` on `issue comment` or `comment add`/`reply`/`edit` is a markdown link in the comment body rather than a Linear attachment, so `issue attachments list`/`download` skip it and `lin download <url>` reads it back; the help for `issue create`/`edit` `--attachment` and `issue attachments add` notes that those do create Linear attachments
 
