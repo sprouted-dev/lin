@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-01
+
 ### Fixed
 - Relative date shorthand too large to represent, such as `issue list --due-after 9999999999w` or `cycle create --duration 9999999999w`, now fails with an out-of-range error instead of panicking or, for large `m` counts in release builds, silently resolving to a date in the opposite direction, and shorthand ending in a multi-byte character such as `3é` no longer panics (#51)
 
